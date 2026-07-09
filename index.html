@@ -1,0 +1,22 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Maze Game</title>
+    <style>
+        body { font-family: sans-serif; text-align: center; }
+        #gameCanvas { border: 2px solid black; background: #eee; display: block; margin: 20px auto; }
+        #startLabel { font-size: 24px; margin-top: 20px; }
+        #info { margin-top: 10px; font-size: 18px; }
+    </style>
+</head>
+<body>
+    <div id="startLabel">Press "S" to Start</div>
+    <canvas id="gameCanvas" width="400" height="400"></canvas>
+    <div id="info">
+        Timer: <span id="timer">0</span> | Score: <span id="score">0</span>
+    </div>
+    <script type="module" src="/main.js"></script>
+</body>
+</html>

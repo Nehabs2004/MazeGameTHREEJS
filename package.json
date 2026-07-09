@@ -1,0 +1,16 @@
+{
+  "name": "maze-game",
+  "version": "1.0.0",
+  "dependencies": {
+    "mousetrap": "^1.6.5",
+    "three": "^0.178.0"
+  },
+  "devDependencies": {
+    "vite": "^7.1.11"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  }
+}
